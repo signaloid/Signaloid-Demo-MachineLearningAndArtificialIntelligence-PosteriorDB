@@ -2,4 +2,5 @@
 demo-native-mc
 data.out
 *.o
+*.d
 build/
